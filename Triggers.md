@@ -1,7 +1,7 @@
 Triggers are PowerShell scripts that allow you to specify an action that AutoSync should queue for execution. Each management agent can have an unlimited number of triggers. 
 
-## Trigger template
-At its simplest form, a trigger is just a PowerShell script file that contains a single function ```Get-RunProfileToExecute```
+### Trigger template
+At its simplest form, a trigger is just a PowerShell script file that contains a single function ```Get-RunProfileToExecute```. The script writes out the name of the run profile to execute, and AutoSync queues the job to run on the management agent
 ```powershell
 # Run a delta import every 5 minutes
 function Get-RunProfileToExecute 
@@ -13,7 +13,19 @@ function Get-RunProfileToExecute
 This example is used to execute the run profile ```DI``` every 5 minutes. 
 AutoSync will call ```Get-RunProfileToExecute``` every 5 seconds, so it is important for performance reasons to ensure you add a Sleep command into your script if it is not essential check that frequently. 
 
-AutoSync will read and execute run profiles received from the pipeline using the ```Write-Output```. A single call can return multiple run profiles, which will be executed in order.
+AutoSync will read and execute run profiles received from the pipeline using the ```Write-Output```. A single call can return multiple run profiles, which will be executed in order. It is also acceptable to not return any run profile name at all.
+
+### Trigger file names
+Trigger files must be named as follows and placed in the configuration directory specified during installation.
+```
+Trigger-{ManagementAgentName}-{TriggerName}.ps1
+```
+Where ```{ManagementAgentName}``` is the name of the Management Agent as it appears in the sync service, and ```{TriggerName}``` is user-defined name for the trigger. Some examples of trigger file names include
+```
+Trigger-ADMA-NightlyFI.ps1
+Trigger-FIMMA-WeeklyFS.ps1
+Trigger-ACMA-PendingChangesCheck.ps1
+```
 
 ### Scheduling run profiles
 A common requirement is to schedule run profiles to be executed at certain times of the day or week. 
