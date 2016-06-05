@@ -62,8 +62,6 @@ function Get-MAConfiguration
 }
 
 ```
-
-
 ### Configuration file naming
 Configuration files must be named as follows and placed in the configuration directory specified during [[installation|Installing-AutoSync]].
 ```
