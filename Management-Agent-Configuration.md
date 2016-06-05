@@ -65,3 +65,13 @@ function Get-MAConfiguration
 
 
 ### Configuration file naming
+Configuration files must be named as follows and placed in the configuration directory specified during [[installation|Installing-AutoSync]].
+```
+Config-{ManagementAgentName}.ps1
+```
+Where ```{ManagementAgentName}``` is the name of the Management Agent as it appears in the sync service. Some examples of config file names include
+```
+Config-ADMA.ps1
+Config-HR System.ps1
+Config-FIM MA.ps1
+```
