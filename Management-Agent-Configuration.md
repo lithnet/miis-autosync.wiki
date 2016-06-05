@@ -2,6 +2,7 @@ Upon startup, AutoSync will perform a discovery operation to configure itself ag
 
 ## Automatic configuration
 The AutoSync service performs the following steps at start up
+
 1. Looks for an Active Directory management agent, and sets up a listener to detect changes
 2. Looks for a FIM MA, and sets up a listener to detect changes
 3. Finds each MAs run profiles, and enables automatic operation for management agents with either an import profile, an export profile, or both
