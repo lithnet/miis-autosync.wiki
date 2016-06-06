@@ -33,4 +33,4 @@ AutoSync requires a standard user service account that has the following permiss
  - **ObjectID**
  - **DisplayName**
 
-If an AD MA is detected, AutoSync will automatically set up a change listener for that domain. The change listener does not require any special user permissions, but it will use the service account to connect by default. To specify another account, see the topic on [[Configuring the AD listener]].
+If an AD MA is detected, AutoSync will automatically set up a change listener for that domain. The change listener does not require any special user permissions, but it will use the service account to connect by default. To specify another account, see the topic on [[Active Directory Change Detection]].
