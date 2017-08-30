@@ -20,7 +20,6 @@ If you do not have single-step run profiles created for your MAs, you will need 
 | DS | Delta synchronization |
 | FS | Full synchronization |
 | EALL | Export (all items) |
-It is important to note that for run profile discovery, AutoSync will ignore any run profile that is a 'drop file only' profile, or has threshold limits.
 
 AutoSync will detect management agents without import or export profiles, and appropriately treat them as read-only or write-only management agents.
 
@@ -28,9 +27,4 @@ AutoSync will detect management agents without import or export profiles, and ap
 AutoSync requires a standard user service account that has the following permissions
 
 - Membership in the **FIMSyncAdmins** group
-- Optionally, if a FIM MA is in use, the service account must have permissions to read from the request history. Read permissions on the following attributes of all 'Request' objects is required.
- - **msidmCompletedTime**
- - **ObjectID**
- - **DisplayName**
-
-If an AD MA is detected, AutoSync will automatically set up a change listener for that domain. The change listener does not require any special user permissions, but it will use the service account to connect by default. To specify another account, see the topic on [[Active Directory Change Detection]].
+- Optionally, if a MIM Service MA is in use, and change detection is required, the service account must have permissions to read from the request history. Read permissions on the `msidmCompletedTime` attribute of all 'Request' objects is required. When configuring the change detection trigger for the MIM Service MA, there is an option to create the sets and MPRs required automatically. 
