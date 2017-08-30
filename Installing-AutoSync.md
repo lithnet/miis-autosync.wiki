@@ -12,15 +12,11 @@ Provide the details of the account created in the [[prerequisites]] section. Not
 
 ![](images/install-service-account.png)
 
-##### Specify the configuration paths
-Specify the paths that AutoSync will use to write its log files and save run history if configured to do so. The configuration path will be used by the service to find triggers and management agent configuration files that you provide 
+##### Specify the log path and admin group
+Specify the path that AutoSync will use to write its log files.
+You also need to provide the name of the group that is allowed to configure the AutoSync service. By default, the FIMSyncAdmins group is used, but any existing domain or local group can be used. Please note if you create a new group, you may need to log off and log back on after installing AutoSync before the new permissions take effect. 
 
 ![](images/install-config-paths.png)
 
-##### Specify the mail server settings
-AutoSync can send email alerts when a run profile fails to complete successfully. Provide the settings for your mail server here. If you require more advanced mail settings such as specifying credentials, see the topic on [[advanced mail configuration]]
-
-![](images/install-mail-settings.png)
-
-### Step 4: Setup triggers and configuration
-See the topic on [[triggers]] and [[management agent configuration]] for more details on how to override the default settings discovery, and customize the behaviour of AutoSync.
+### Step 4: Configure the service
+Launch the AutoSync editor, and review the topic on [[configuration]] for more details on how to configure the AutoSync service.
