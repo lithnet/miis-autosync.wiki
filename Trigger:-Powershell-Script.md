@@ -12,7 +12,7 @@ The PowerShell script trigger is available to use on any MA. From the triggers p
 | Wait for the following duration after the script compeltes before invoking it again | The trigger engine will continually call `Get-RunProfileToExecute` at the interval specified here |
 | Error handling | If the PowerShell throws an error, you can either terminate the script, or reset the PowerShell enviroment and restart the script. If email settings are enabled, an email will be sent when the trigger encounters an error |
 
-### Trigger template
+### Trigger script template
 #### Triggering a run profile by name
 At its simplest form, a trigger is just a PowerShell script file that contains a single function ```Get-RunProfileToExecute```. The script writes out the name of the run profile to execute, and AutoSync queues the job to run on the management agent
 ```powershell
@@ -26,6 +26,8 @@ function Get-RunProfileToExecute
 This example executes the run profile ```DI``` after sleeping for 5 minutes. AutoSync will call ```Get-RunProfileToExecute``` every 5 seconds by default, so it is important to set this value to one that is appropriate for your script. 
 
 AutoSync will read and execute run profiles received from the pipeline using the ```Write-Output```. A single call can return multiple run profiles, which will be executed in order. It is also acceptable to not return any run profile name at all.
+
+Of course, your scripts will do a lot more than sleep and specify a static run profile. You can query databases, web services, make API calls, run executables - anything you can think of. If there is nothing you want AutoSync to run after performing your analysis, then just let the `Get-RunProfileToExecute` function exit without writing anything to the pipeline. AutoSync will call the function again at the next specified interval.
 
 Simple triggers need only return the name of the run profile to execute, but more advanced triggers can specify additional execution options by returning an ```Lithnet.Miiserver.Autosync.ExecutionParameters``` object. 
 This object provides the ability to execute a run profile by 'type' rather than by name, as well as specifying that a run profile should be run exclusively.
@@ -73,3 +75,6 @@ Allowed values for RunProfileType:
 
 #### Storing variables between runs
 The PowerShell session state is saved between runs, so you can set variables outside of the ```Get-RunProfileToExecute``` function and they will persist between calls.
+
+### Trigger Gallery
+Visit the [Powershell Script Trigger gallery] to see pre-made triggers that you can use in your projects.
