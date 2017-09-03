@@ -1,7 +1,7 @@
 Each management agent in AutoSync must be configured before AutoSync will be able to manage it. 
 
 ## General
-![](images/ma-general.png)
+![](images/ma-config-general.png)
 
 | Setting | Description |
 | --- | ---- |
@@ -14,7 +14,7 @@ AutoSync must know which run profiles should be used for the various operations 
 
 You can leave certain profiles blank if you don't want AutoSync to perform that function. For example, if you don't want AutoSync to ever perform an export, leave the export profile name blank.
 
-![](images/ma-runprofiles.png)
+![](images/ma-config-runprofiles.png)
 
 | Setting | Description |
 | --- | ---- |
@@ -28,4 +28,4 @@ You can leave certain profiles blank if you don't want AutoSync to perform that 
 
 ## Triggers
 Triggers are used by AutoSync to detect changes in connected systems and schedule import operations, and to execute run profiles outside of the standard _delta import, delta sync, export, confirming import_ cycle. See the topic on [[triggers]] to learn about the types of triggers available, and how to configure them.
-![](images/ma-triggers.png)
+![](images/ma-config-triggers.png)
