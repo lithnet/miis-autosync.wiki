@@ -1,6 +1,8 @@
 ### Summary
 AutoSync has built-in support for triggering a run profile at a repeating interval. For example, a management agent may not have delta import suport, requiring instead to perform a full import every 30 minutes. Repeating interval triggers are not restricted to running only import operations - any run profile type can be triggered.
 
+If you need to run a profile at a particular time (eg every 4 hours starting at midday, or every sunday at 4am), use the [[scheduled interval trigger]] instead.
+
 ### Configuration
 This trigger is available to use on any MA. From the triggers page, select `Add trigger...` and the repeating interval trigger will be available from the drop down list. Each management agent can have an unlimited number of repeating interval triggers. 
 
