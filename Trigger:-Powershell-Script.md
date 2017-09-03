@@ -23,8 +23,7 @@ function Get-RunProfileToExecute
     Write-output "DI";
 }
 ```
-This example is used to execute the run profile ```DI``` 
-AutoSync will call ```Get-RunProfileToExecute``` every 5 seconds by default, so it is important to set this value to one that is appropriate for your script. 
+This example executes the run profile ```DI``` after sleeping for 5 minutes. AutoSync will call ```Get-RunProfileToExecute``` every 5 seconds by default, so it is important to set this value to one that is appropriate for your script. 
 
 AutoSync will read and execute run profiles received from the pipeline using the ```Write-Output```. A single call can return multiple run profiles, which will be executed in order. It is also acceptable to not return any run profile name at all.
 
