@@ -2,7 +2,7 @@
 AutoSync contains an out of box trigger that can be used on the MIM Service management agent, which will automatically detect changes in the MIM service, and trigger a delta import.
 
 ### Configuration
-The MIM servie trigger is only available on a MIM Service MA. From the triggers page, select `Add trigger...` and the MIM service change detection trigger will be available from the drop down list. Please note that only a single instance of the MIM service trigger can be added.
+The MIM service trigger is only available on a MIM Service MA. From the triggers page, select `Add trigger...` and the MIM service change detection trigger will be available from the drop down list. Please note that only a single instance of the MIM service trigger can be added.
 
 ![](images/mim-service-trigger.png)
 
