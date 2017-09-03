@@ -2,7 +2,7 @@
 AutoSync provides administrators the ability to create their own custom triggers using Powershell scripts. Anything you can script in PowerShell can be turned into a trigger. PowerShell triggers are not restricted to running import oeprations - any run profile type can be triggered.
 
 ### Configuration
-The PowerShell script trigger is available to use on any MA. From the triggers page, select Add trigger... and the PowerShell script trigger will be available from the drop down list. Each management agent can have an unlimited number of PowerShell triggers. 
+The PowerShell script trigger is available to use on any MA. From the triggers page, select `Add trigger...` and the PowerShell script trigger will be available from the drop down list. Each management agent can have an unlimited number of PowerShell triggers. 
 
 ![](images/ps-trigger.png)
 
