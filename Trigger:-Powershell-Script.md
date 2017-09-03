@@ -77,4 +77,4 @@ Allowed values for RunProfileType:
 The PowerShell session state is saved between runs, so you can set variables outside of the ```Get-RunProfileToExecute``` function and they will persist between calls.
 
 ### Trigger Gallery
-Visit the [Powershell Script Trigger gallery] to see pre-made triggers that you can use in your projects.
+Visit the [[Powershell Script trigger gallery]] to see pre-made triggers that you can use in your projects.
