@@ -19,7 +19,7 @@ You can leave certain profiles blank if you don't want AutoSync to perform that 
 | Setting | Description |
 | --- | ---- |
 | Confirming import | Called automatically by AutoSync after an export has been performed |
-| Delta import | Called by certain triggers when changes have been detected in a connected system |
+| Delta import | Called by certain triggers when changes have been detected in a connected system. If the management agent doesn't support delta imports, specify a full import profile |
 | Delta sync | Called automatically by AutoSync after an import operation has been performed |
 | Export | Called automatically by AutoSync when staged exports are detected on a management agent |
 | Full import | Not called by AutoSync automatically. Only called by custom PowerShell script triggers |
