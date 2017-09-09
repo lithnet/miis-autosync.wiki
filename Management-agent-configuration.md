@@ -18,7 +18,7 @@ You can leave certain profiles blank if you don't want AutoSync to perform that 
 
 | Setting | Description |
 | --- | ---- |
-| Confirming import | Called automatically by AutoSync when after an export has been performed |
+| Confirming import | Called automatically by AutoSync after an export has been performed |
 | Delta import | Called by certain triggers when changes have been detected in a connected system |
 | Delta sync | Called automatically by AutoSync after an import operation has been performed |
 | Export | Called automatically by AutoSync when staged exports are detected on a management agent |
