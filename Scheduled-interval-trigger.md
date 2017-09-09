@@ -14,3 +14,5 @@ This trigger is available to use on any MA. From the triggers page, select `Add 
 | Trigger the run profile every | The amount of time which must pass before the run profile is triggered |
 | Starting from | The day and time to start the execution on |
 | Run profile must be run exclusively | If this box is checked, then when this profile is triggered, AutoSync prevents any new jobs from starting, it waits for all existing jobs to finish, runs the job, and then resumes normal operations |
+
+Note, that while you can specify a multi-step run profile, it is always best practice to specify single-step run profiles, and let AutoSync determine what follow up actions are required. 
