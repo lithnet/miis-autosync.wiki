@@ -13,3 +13,5 @@ This trigger is available to use on any MA. From the triggers page, select `Add 
 | Run profile | The run profile to execute |
 | Trigger the run profile every | The amount of time which must pass before the run profile is triggered. Note that is the amount of time since the management agent's executor was started. If this value is set to every 1 hour, then the first execution would take place one hour from when the service started |
 | Run profile must be run exclusively | If this box is checked, then when this profile is triggered, AutoSync prevents any new jobs from starting, it waits for all existing jobs to finish, runs the job, and then resumes normal operations |
+
+Note, that while you can specify a multi-step run profile, it is always best practice to specify single-step run profiles, and let AutoSync determine what follow up actions are required. 
