@@ -34,6 +34,8 @@ Triggers are used by AutoSync to detect changes in connected systems and schedul
 ![](images/ma-config-triggers.png)
 
 ## Advanced
+![](images/ma-config-advanced.png)
+
 | Setting | Description |
 | --- | ---- |
 | Execution controller script | This optional, advanced feature allows you to use a PowerShell script to determine if a run profile should be executed, and provides the ability to assess the results of a run profile upon completion. See the topic on [[execution controllers]] for more information. |
