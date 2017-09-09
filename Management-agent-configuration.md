@@ -12,7 +12,11 @@ Each management agent in AutoSync must be configured before AutoSync will be abl
 ## Run Profiles
 AutoSync must know which run profiles should be used for the various operations it needs to perform. When initially configuring the management agent, AutoSync will take a best-guess at working out which profiles should be used. You should check to ensure these profiles are correct.
 
-You can leave certain profiles blank if you don't want AutoSync to perform that function. For example, if you don't want AutoSync to ever perform an export, leave the export profile name blank.
+**AutoSync only supports single-step run profiles**
+
+You will need to create single-step run profiles for each of your MAs if they do not already exist. AutoSync needs to have full control of what run profiles execute in order to ensure accurate locking and triggering of the correct follow up run profiles.
+
+You can leave certain profiles blank if you don't want AutoSync to perform that function. For example, if you don't want AutoSync to ever perform an export, set the export profile name to `(none)`.
 
 ![](images/ma-config-runprofiles.png)
 
