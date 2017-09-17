@@ -3,10 +3,9 @@
 Download the installer from the [releases page](https://github.com/lithnet/miis-autosync/releases/)
 
 ### Step 2: Configure and Install Prerequisites 
-Read the installation [[prerequisites]] and create the service account
+Read the installation [[prerequisites]] and create the service account. You should add the service account to the MIM sync admins group.
 
 ### Step 3: Install the service
-
 ##### Specify the service account credentials
 Provide the details of the account created in the [[prerequisites]] section. Note the password is not validated by the installer, so ensure it is correct.
 
