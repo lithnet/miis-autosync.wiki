@@ -38,5 +38,5 @@ Triggers are used by AutoSync to detect changes in connected systems and schedul
 
 | Setting | Description |
 | --- | ---- |
-| Execution controller script | This optional, advanced feature allows you to use a PowerShell script to determine if a run profile should be executed, and provides the ability to assess the results of a run profile upon completion. See the topic on [[execution controllers]] for more information. |
+| Execution controller script | This optional, advanced feature allows you to use a PowerShell script to determine if a run profile should be executed, and provides the ability to assess the results of a run profile upon completion. See the topic on [[execution controller scripts]] for more information. |
 | Lock management agents | This field should contain a semi-colon separated list of other management agents that should not run at the same time as the selected management agent. AutoSync will wait for a lock these management agents before running any run profile |
