@@ -1,4 +1,4 @@
-Execution controllers are an optional feature for very advanced scenarios. They provide the capability to 
+Execution controller scripts are an optional feature for very advanced scenarios. They provide the capability to 
 - Intercept the execution queue and determine if you want AutoSync to execute a run profile or not
 - Receive the results of a run profile after execution and perform follow up actions, that can including asking the AutoSync service to terminate itself.
 
