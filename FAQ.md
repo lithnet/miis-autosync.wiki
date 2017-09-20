@@ -25,3 +25,8 @@ Not yet, but the functionality is coming.
 #### I've created a PowerShell trigger that I think other people can use. Is there somewhere I can share it?
 Yes. We've put the [[PowerShell script trigger gallery]] together so people can share trigger scripts with the community.
 
+#### Does AutoSync support multi-step run profiles
+It is only supported to run AutoSync with single-step run profiles. Firstly, to determine what actions to take next, AutoSync only evaluates results from the last step of a run. Other actions in the run profile will go unseen. Secondly, if any step in a run profile requires a lock, the lock must be obtained for the entire run profile. For example, if you ran a combined full import and delta sync profile, the synchronization lock must be obtained for the full run, instead of just the delta sync component. This can prevent other operations from starting and result in unnecessary delays.
+
+#### Does AutoSync support multi-partition management agents
+At this stage, AutoSync supports only management agents with a single partition.
