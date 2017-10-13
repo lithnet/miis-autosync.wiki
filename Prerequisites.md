@@ -1,6 +1,6 @@
 # Installation Prerequisites
 AutoSync requires the following software components to work correctly
-- Microsoft .NET Framework 4.5 or later
+- Microsoft .NET Framework 4.6.1 or later
 - Microsoft Forefront Identity Manager 2010 R2 version 4.1.3441 or later
 - PowerShell 3.0 or later
 
