@@ -30,3 +30,6 @@ For automatic operations, AutoSync only supports single-step run profiles. Trigg
 
 #### Does AutoSync support multi-partition management agents
 Version 1.1 and above support management agents with multiple partitions
+
+#### Why does the AutoSync service account need to be a member of the FIMSyncAdmins group?
+Loading information about the management agents, their partitions, and run profiles can only be performed with FIMSyncAdmin permissions. While the execution of run profiles only requires 'Operator' rights, AutoSync needs to understand the configuration of each management agent in order to correctly operate.
