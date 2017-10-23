@@ -9,7 +9,7 @@ The AutoSync service can only be installed on the same server as the FIM Synchro
 # Run profile configuration
 A key feature of AutoSync is that it will run only the operations that are needed, when they are needed. In order to do so, AutoSync needs to be able to have full control over the specific run profiles that are being executed. 
 
-*AutoSync does not support multi-step run profiles* 
+*AutoSync does not support multi-step run profiles for automatic operations* 
 
 If you do not have single-step run profiles created for your MAs, you will need to create them. Run profile names are not important (AutoSync will find them no matter what they are called), but the following can be used if you are stuck for ideas.
 
