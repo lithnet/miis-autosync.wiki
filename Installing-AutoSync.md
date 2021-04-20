@@ -18,4 +18,4 @@ You also need to provide the name of the group that is allowed to configure the 
 ![](images/install-config-paths.png)
 
 ### Step 4: Configure the service
-Launch the AutoSync editor, and review the topic on [[configuration]] for more details on how to configure the AutoSync service.
+Launch the AutoSync editor, and review the topic on [[configuration|configuring the autosync service]] for more details on how to configure the AutoSync service.
