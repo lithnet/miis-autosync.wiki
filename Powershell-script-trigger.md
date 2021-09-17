@@ -73,6 +73,16 @@ Allowed values for RunProfileType:
 - DeltaSync 
 - FullSync 
 
+#### Passing credentials from the UI
+You can obtain a `PSCredential` object that contains the credentials provided in the configuration UI for the PowerShell trigger, but including a parameter called `$credentials` in your function definition as shown below.
+
+```powershell
+function Get-RunProfileToExecute($credentials) 
+{
+...
+}
+```
+
 #### Storing variables between runs
 The PowerShell session state is saved between runs, so you can set variables outside of the ```Get-RunProfileToExecute``` function and they will persist between calls.
 
