@@ -83,6 +83,16 @@ function Get-RunProfileToExecute($credentials)
 }
 ```
 
+#### Passing the MA name into the script
+You can have autosync pass in the name of the MA by adding a `$maname` parameter to the signature of the method.
+
+```powershell
+function Get-RunProfileToExecute($maname) 
+{
+...
+}
+```
+
 #### Storing variables between runs
 The PowerShell session state is saved between runs, so you can set variables outside of the ```Get-RunProfileToExecute``` function and they will persist between calls.
 
